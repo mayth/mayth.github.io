@@ -6,7 +6,7 @@ slug: uri-parsing-in-webclient
 tags:
   - .NET Framework
   - Mono
-  - C#
+  - CSharp
 aliases:
     - /blog/2014/05/07/uri-parsing-in-webclient/
 ---
