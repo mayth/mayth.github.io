@@ -1,5 +1,5 @@
 baseURL = 'https://aquarite.info/'
-languageCode = 'ja-jp'
+locale = 'ja-jp'
 title = 'Hello, (forgotten) world ☂'
 author = 'Mei Akizuru'
 theme = 'blackburn'
@@ -8,7 +8,7 @@ canonifyurls = true
 hasCJKLanguage = true
 summaryLength = 140
 
-ignoreErrors = ["error-remote-getjson"]
+ignoreLogs = ["error-remote-getjson"]
 
 [markup]
   [markup.goldmark]
