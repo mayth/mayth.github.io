@@ -104,13 +104,13 @@
                 currentLink = ddm._menu.querySelector(':focus');
 
                 // Dismiss an open menu on ESC
-                if (e.keyCode === 27) {
+                if (e.key === 'Escape') {
                     /* Esc */
                     ddm.halt(e);
                     ddm.hide();
                 }
                 // Go to the next link on down arrow
-                else if (ARROW_KEYS_ENABLED && e.keyCode === 40) {
+                else if (ARROW_KEYS_ENABLED && e.key === 'ArrowDown') {
                     /* Down arrow */
                     ddm.halt(e);
                     // get the nextSibling (an LI) of the current link's LI
@@ -129,7 +129,7 @@
                     }
                 }
                 // Go to the previous link on up arrow
-                else if (ARROW_KEYS_ENABLED && e.keyCode === 38) {
+                else if (ARROW_KEYS_ENABLED && e.key === 'ArrowUp') {
                     /* Up arrow */
                     ddm.halt(e);
                     // get the currently focused link
